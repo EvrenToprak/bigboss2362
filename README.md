@@ -1,6 +1,1 @@
 - 👋 Hi, I’m @evren
-- 👀 I’m interested in data analysis, data science, 
-- 🌱 I’m currently learning Sql and Phyton
-- 💞️ I’m looking to collaborate on ...
-- 📫 You can touch me with https://www.instagram.com/evrenaaydin/
-- ⚡ Fun fact: ım rare
